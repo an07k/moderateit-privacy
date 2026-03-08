@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – Moderate It!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #0d0d0f;
+      --surface: #141417;
+      --border: #222228;
+      --accent: #c8f135;
+      --accent-dim: rgba(200,241,53,0.12);
+      --text: #e8e8ec;
+      --muted: #7a7a8a;
+      --heading: #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* Grain overlay */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.4;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 80px 24px 120px;
+    }
+
+    /* Header */
+    header {
+      margin-bottom: 64px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 48px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: 'Syne', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-dim);
+      border: 1px solid rgba(200,241,53,0.25);
+      padding: 5px 12px;
+      border-radius: 2px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 800;
+      color: var(--heading);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 48px;
+      padding: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    section::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px;
+      height: 100%;
+      background: var(--accent);
+      opacity: 0.5;
+    }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin: 12px 0;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: var(--text);
+      padding: 6px 0 6px 20px;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 13px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(200,241,53,0.3);
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-color: var(--accent); }
+
+    strong {
+      color: var(--heading);
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer span {
+      color: var(--accent);
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="badge">Legal</div>
+    <h1>Privacy <span>Policy</span></h1>
+    <p class="meta">Moderate It! &nbsp;·&nbsp; Last updated: March 8, 2025 &nbsp;·&nbsp; Effective immediately</p>
+  </header>
+
+  <section>
+    <h2>1. Introduction</h2>
+    <p>Welcome to <strong>Moderate It!</strong> ("the App"), developed by <strong>Anıl Studio</strong>. This Privacy Policy explains how we collect, use, and protect your information when you use our application.</p>
+    <p>By using Moderate It!, you agree to the collection and use of information in accordance with this policy.</p>
+  </section>
+
+  <section>
+    <h2>2. Information We Collect</h2>
+    <p>We collect the following information depending on how you use the app:</p>
+    <p><strong>Registered Accounts:</strong></p>
+    <ul>
+      <li>Nickname (unique username)</li>
+      <li>Display name (shown in-game)</li>
+      <li>Password (stored as a salted SHA-256 hash — never in plain text)</li>
+      <li>Avatar color preference</li>
+      <li>Game statistics (total games, wins, losses, gold balance)</li>
+      <li>Account creation timestamp</li>
+    </ul>
+    <p style="margin-top:16px"><strong>Guest Sessions:</strong></p>
+    <ul>
+      <li>Display name</li>
+      <li>Avatar color preference</li>
+      <li>Session creation timestamp</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. How We Use Your Information</h2>
+    <ul>
+      <li>To authenticate and manage your account</li>
+      <li>To display your profile and statistics within the app</li>
+      <li>To enable multiplayer game room functionality</li>
+      <li>To improve app performance and fix bugs</li>
+    </ul>
+    <p>We do <strong>not</strong> sell, trade, or rent your personal information to third parties.</p>
+  </section>
+
+  <section>
+    <h2>4. Data Storage & Security</h2>
+    <p>Your data is stored securely using <strong>Google Firebase (Firestore)</strong>, a cloud database service provided by Google LLC. Firebase is compliant with GDPR and other major data protection standards.</p>
+    <p>Passwords are never stored in plain text. We use <strong>SHA-256 hashing with a unique salt</strong> per user to protect your credentials.</p>
+    <p>A unique user ID is stored locally on your device via <strong>SharedPreferences</strong> to maintain your session between app launches.</p>
+  </section>
+
+  <section>
+    <h2>5. Third-Party Services</h2>
+    <p>Moderate It! uses the following third-party services:</p>
+    <ul>
+      <li><strong>Google Firebase</strong> — cloud database and app infrastructure</li>
+    </ul>
+    <p>These services have their own privacy policies. We encourage you to review <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase's Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>6. Children's Privacy</h2>
+    <p>Moderate It! is intended for users aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, please contact us and we will promptly delete it.</p>
+  </section>
+
+  <section>
+    <h2>7. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Request access to the personal data we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Request deletion of your account and associated data</li>
+    </ul>
+    <p>To exercise these rights, please contact us at the email below.</p>
+  </section>
+
+  <section>
+    <h2>8. Data Retention</h2>
+    <p>Registered account data is retained until you request deletion. Guest session data may be automatically cleaned up after periods of inactivity.</p>
+  </section>
+
+  <section>
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be reflected by updating the "Last updated" date at the top of this page. Continued use of the app after changes constitutes acceptance of the new policy.</p>
+  </section>
+
+  <section>
+    <h2>10. Contact Us</h2>
+    <p>If you have any questions or requests regarding this Privacy Policy, please contact us:</p>
+    <p><strong>Email:</strong> <a href="mailto:anil.studio@hotmail.com">anil.studio@hotmail.com</a></p>
+    <p><strong>Developer:</strong> Anıl Studio</p>
+  </section>
+
+  <footer>
+    <p>© 2025 <span>Anıl Studio</span>. All rights reserved. &nbsp;·&nbsp; Moderate It!</p>
+  </footer>
+
+</div>
+</body>
+</html>
