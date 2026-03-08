@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Terms of Service – Moderate It!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #0d0d0f;
+      --surface: #141417;
+      --border: #222228;
+      --accent: #c8f135;
+      --accent-dim: rgba(200,241,53,0.12);
+      --text: #e8e8ec;
+      --muted: #7a7a8a;
+      --heading: #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.4;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 80px 24px 120px;
+    }
+
+    header {
+      margin-bottom: 64px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 48px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: 'Syne', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-dim);
+      border: 1px solid rgba(200,241,53,0.25);
+      padding: 5px 12px;
+      border-radius: 2px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 800;
+      color: var(--heading);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    h1 span { color: var(--accent); }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    section {
+      margin-bottom: 48px;
+      padding: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    section::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px;
+      height: 100%;
+      background: var(--accent);
+      opacity: 0.5;
+    }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin: 12px 0;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: var(--text);
+      padding: 6px 0 6px 20px;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 13px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(200,241,53,0.3);
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-color: var(--accent); }
+
+    strong {
+      color: var(--heading);
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer span {
+      color: var(--accent);
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="badge">Legal</div>
+    <h1>Terms of <span>Service</span></h1>
+    <p class="meta">Moderate It! &nbsp;·&nbsp; Last updated: March 8, 2025 &nbsp;·&nbsp; Effective immediately</p>
+  </header>
+
+  <section>
+    <h2>1. Acceptance of Terms</h2>
+    <p>By downloading, installing, or using <strong>Moderate It!</strong> ("the App"), developed by <strong>Anıl Studio</strong>, you agree to be bound by these Terms of Service. If you do not agree, please do not use the App.</p>
+  </section>
+
+  <section>
+    <h2>2. Eligibility</h2>
+    <p>You must be at least <strong>13 years old</strong> to use Moderate It!. By using the App, you confirm that you meet this requirement.</p>
+    <p>If you are under 18, you represent that your parent or guardian has reviewed and agreed to these Terms on your behalf.</p>
+  </section>
+
+  <section>
+    <h2>3. Description of Service</h2>
+    <p>Moderate It! is a <strong>party game moderator application</strong> designed to facilitate in-person social deduction games among groups of players. The App manages roles, game flow, and player sessions.</p>
+    <p>The App is currently provided <strong>free of charge</strong>. We reserve the right to introduce optional in-app purchases or premium features in the future. Any such changes will be clearly communicated to users in advance.</p>
+  </section>
+
+  <section>
+    <h2>4. User Accounts</h2>
+    <p>You may use the App as a registered user or as a guest. You are responsible for:</p>
+    <ul>
+      <li>Keeping your account credentials confidential</li>
+      <li>All activity that occurs under your account</li>
+      <li>Providing accurate information during registration</li>
+    </ul>
+    <p>We reserve the right to suspend or terminate accounts that violate these Terms.</p>
+  </section>
+
+  <section>
+    <h2>5. Acceptable Use</h2>
+    <p>You agree not to use the App to:</p>
+    <ul>
+      <li>Harass, abuse, or harm other players</li>
+      <li>Attempt to hack, reverse engineer, or exploit the App</li>
+      <li>Create fake accounts or impersonate others</li>
+      <li>Use the App for any unlawful purpose</li>
+      <li>Interfere with other users' enjoyment of the App</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Intellectual Property</h2>
+    <p>All content, design, code, and assets within Moderate It! are the property of <strong>Anıl Studio</strong> and are protected by applicable intellectual property laws.</p>
+    <p>You may not copy, reproduce, distribute, or create derivative works from any part of the App without our express written permission.</p>
+  </section>
+
+  <section>
+    <h2>7. Disclaimer of Warranties</h2>
+    <p>The App is provided <strong>"as is"</strong> without warranties of any kind, either express or implied. We do not guarantee that the App will be error-free, uninterrupted, or meet your specific requirements.</p>
+  </section>
+
+  <section>
+    <h2>8. Limitation of Liability</h2>
+    <p>To the fullest extent permitted by law, Anıl Studio shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the App.</p>
+  </section>
+
+  <section>
+    <h2>9. Changes to These Terms</h2>
+    <p>We may update these Terms from time to time. Changes will be reflected by updating the "Last updated" date. Continued use of the App after changes constitutes your acceptance of the new Terms.</p>
+  </section>
+
+  <section>
+    <h2>10. Governing Law</h2>
+    <p>These Terms are governed by the laws of the <strong>Republic of Turkey</strong>. Any disputes arising from these Terms shall be resolved in the courts of Eskişehir, Turkey.</p>
+  </section>
+
+  <section>
+    <h2>11. Contact Us</h2>
+    <p>If you have any questions about these Terms, please contact us:</p>
+    <p><strong>Email:</strong> <a href="mailto:anil.studio@hotmail.com">anil.studio@hotmail.com</a></p>
+    <p><strong>Developer:</strong> Anıl Studio</p>
+  </section>
+
+  <footer>
+    <p>© 2025 <span>Anıl Studio</span>. All rights reserved. &nbsp;·&nbsp; Moderate It!</p>
+  </footer>
+
+</div>
+</body>
+</html>
